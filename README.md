@@ -1,5 +1,59 @@
 ## Hi there 👋
+<div align="center">
 
+# 👋 Hello, I'm Developer!
+
+### Welcome to my GitHub Portfolio
+
+💻 Web Development | 🎨 UI/UX | 🚀 Projects
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+안녕하세요!
+
+웹 개발과 UI/UX 디자인에 관심을 가지고
+다양한 프로젝트를 진행하고 있습니다.
+
+- 🌱 현재 학습 중: HTML, CSS, JavaScript
+- 💻 개발 환경: VS Code
+- 🎯 관심 분야: Web Development, UI/UX
+- 🚀 목표: 사용자에게 편리한 웹 서비스 만들기
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+HTML | CSS | JavaScript
+
+### Tools
+
+Git | GitHub | VS Code
+
+---
+
+## 📂 Projects
+
+### 🌟 My Portfolio
+
+진행한 프로젝트를 소개하는 공간입니다.
+
+- 프로젝트 소개
+- 주요 기능
+- 사용 기술
+- GitHub 링크
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/hyeminee1
+- Email: ww5266@naver.com
 <!--
 **hyeminee1/hyeminee1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
