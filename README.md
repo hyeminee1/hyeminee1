@@ -1,5 +1,9 @@
 <div align="center">
 
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:163172,100:D6E4F0&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=38&fontColor=FFFFFF&animation=fadeIn)
+
+</div>
+
 # 👋 Hello, I'm Developer!
 
 ### Welcome to my GitHub Portfolio
