@@ -34,45 +34,68 @@
 
 ---
 
-<h2>🛠️ Tech Stack</h2>
+<!-- Tech Stack -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=Tech%20Stack&fontSize=32&fontColor=769FCD" alt="Tech Stack" />
+
+<br>
+
+<!-- Frontend -->
 <h3>🌐 Frontend</h3>
 
-<table>
+<table align="center">
 <tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html" width="45"><br>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=html" width="55" /><br>
 HTML5
 </td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=css" width="45"><br>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=css" width="55" /><br>
 CSS3
 </td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" width="45"><br>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=js" width="55" /><br>
 JavaScript
 </td>
+
 </tr>
 </table>
 
+<br>
+
+<!-- Tools -->
 <h3>⚙️ Tools</h3>
 
-<table>
+<table align="center">
 <tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="45"><br>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=git" width="55" /><br>
 Git
 </td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=github" width="45"><br>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=github" width="55" /><br>
 GitHub
 </td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vscode" width="45"><br>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=vscode" width="55" /><br>
 VS Code
 </td>
+
 </tr>
 </table>
+
+</div>
+
+<br>
+
+---
 
 
 ---
