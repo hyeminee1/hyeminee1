@@ -124,7 +124,74 @@ VS Code
 <br>
 
 ---
+<!-- Projects -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=My%20Projects&fontSize=32&fontColor=769FCD" alt="My Projects" />
+
+<br>
+
+<!-- Project 01 -->
+<h3>💻 Project 01</h3>
+
+<p>
+dinner-roulette 입니다.<br>
+저녁으로 무엇을 먹을지 고민하는 분들을 위한 저녁 뭐먹지! 랜덤 룰렛입니다.
+</p>
+
+<!-- Tech Stack -->
+<p>
+<img src="https://img.shields.io/badge/HTML5-769FCD?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-B9D7EA?style=flat-square&logo=css&logoColor=black" />
+<img src="https://img.shields.io/badge/JavaScript-D6E6F2?style=flat-square&logo=javascript&logoColor=black" />
+</p>
+
+<!-- Project Links -->
+<p>
+<a href="https://github.com/hyeminee1/dinner-roulette">
+<img src="https://img.shields.io/badge/GitHub-769FCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://hyemineee1.github.io/dinner-roulette/">
+<img src="https://img.shields.io/badge/Live_Demo-B9D7EA?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+</p>
+
+<br>
+
+---
+
+<!-- Project 02 -->
+<h3>🌐 Project 02</h3>
+
+<p>
+두 번째 프로젝트는 테트리스 게임입니다.<br>
+4개의 블록으로 이루어진 퍼즐게임입니다. 떨어지는 블록을 쌓아 줄을 완성하며 점수를 얻는 게임입니다.
+</p>
+
+<!-- Tech Stack -->
+<p>
+<img src="https://img.shields.io/badge/HTML5-769FCD?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-B9D7EA?style=flat-square&logo=css&logoColor=black" />
+<img src="https://img.shields.io/badge/JavaScript-D6E6F2?style=flat-square&logo=javascript&logoColor=black" />
+</p>
+
+<!-- Project Links -->
+<p>
+<a href="https://github.com/hyeminee1/tetris-game">
+<img src="https://img.shields.io/badge/GitHub-769FCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://hyeminee1.github.io/tetris-game/">
+<img src="https://img.shields.io/badge/Live_Demo-B9D7EA?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+</p>
+
+</div>
+
+<br>
+
+---
 ---
 
 ---
