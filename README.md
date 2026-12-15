@@ -53,7 +53,6 @@ Git | GitHub | VS Code
 ## 📫 Contact
 
 - GitHub: https://github.com/hyeminee1
-- Email: ww5266@naver.com
 <!--
 **hyeminee1/hyeminee1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
