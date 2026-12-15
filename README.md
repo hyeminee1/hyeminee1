@@ -1,6 +1,12 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:163172,100:D6E4F0&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=38&fontColor=FFFFFF&animation=fadeIn)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7FBFC,30:D6E6F2,65:B9D7EA,100:769FCD&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=38&fontColor=FFFFFF&animation=fadeIn" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=769FCD&center=true&vCenter=true&width=500&lines=Hello!+Welcome+to+my+GitHub;I'm+learning+Web+Development;Let's+Build+Something+Amazing!" alt="Typing SVG" />
 
 </div>
 
