@@ -34,15 +34,48 @@
 
 ---
 
-## 🛠️ Tech Stack
+<h2>🛠️ Tech Stack</h2>
 
-### Frontend
+<h3>🌐 Frontend</h3>
 
-HTML | CSS | JavaScript
+<table>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=html" width="45"><br>
+HTML5
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=css" width="45"><br>
+CSS3
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=js" width="45"><br>
+JavaScript
+</td>
+</tr>
+</table>
 
-### Tools
+<h3>⚙️ Tools</h3>
 
-Git | GitHub | VS Code
+<table>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" width="45"><br>
+Git
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=github" width="45"><br>
+GitHub
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vscode" width="45"><br>
+VS Code
+</td>
+</tr>
+</table>
+
+
+---
 
 ---
 
