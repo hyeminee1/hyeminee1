@@ -96,7 +96,34 @@ VS Code
 <br>
 
 ---
+<!-- GitHub Stats -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=GitHub%20Stats&fontSize=32&fontColor=769FCD" alt="GitHub Stats" />
+
+<br>
+
+<!-- GitHub 활동 통계 -->
+<img
+  src="https://github-readme-stats.vercel.app/api?username=hyeminee1&show_icons=true&theme=transparent&title_color=769FCD&text_color=769FCD&icon_color=B9D7EA&border_color=D6E6F2&hide_border=false"
+  height="170"
+  alt="GitHub Stats"
+/>
+
+<br><br>
+
+<!-- 사용 언어 통계 -->
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyeminee1&layout=compact&theme=transparent&title_color=769FCD&text_color=769FCD&border_color=D6E6F2"
+  height="170"
+  alt="Top Languages"
+/>
+
+</div>
+
+<br>
+
+---
 
 ---
 
