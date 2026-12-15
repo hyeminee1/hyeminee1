@@ -192,7 +192,46 @@ dinner-roulette 입니다.<br>
 <br>
 
 ---
----
+
+<!-- GitHub Activity -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=GitHub%20Activity&fontSize=32&fontColor=769FCD" alt="GitHub Activity" />
+
+<br>
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=hyeminee1&bg_color=0D1117&color=769FCD&line=B9D7EA&point=D6E6F2&area=true&hide_border=true"
+  width="95%"
+  alt="GitHub Activity Graph"
+/>
+
+</div>
+
+<br>
+
+<!-- Contact -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=Connect%20With%20Me&fontSize=32&fontColor=769FCD" alt="Connect With Me" />
+
+<br>
+
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-769FCD?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.notion.so/YOUR_NOTION_PAGE">
+<img src="https://img.shields.io/badge/Notion-B9D7EA?style=for-the-badge&logo=notion&logoColor=black" />
+</a>
+
+<a href="https://github.com/hyeminee1">
+<img src="https://img.shields.io/badge/GitHub-D6E6F2?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</div>
+
+<br>
 
 ---
 
