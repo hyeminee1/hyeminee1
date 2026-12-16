@@ -251,6 +251,21 @@ dinner-roulette 입니다.<br>
 ## 📫 Contact
 
 - GitHub: https://github.com/hyeminee1
+
+  <!-- Visitor Counter -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=Profile%20Visitors&fontSize=32&fontColor=769FCD" alt="Profile Visitors" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20Views&color=769FCD&style=for-the-badge" alt="Profile Views" />
+
+</div>
+
+<br>
+
+---
 <!--
 **hyeminee1/hyeminee1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
